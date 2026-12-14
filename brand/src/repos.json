@@ -267,6 +267,13 @@
       "command": "composer require pollora/wp-rocket"
     },
     {
+      "repo": "comb",
+      "family": "package",
+      "name": "Comb",
+      "tagline": "Turn off what your WordPress site does not use.",
+      "command": "composer require pollora/comb"
+    },
+    {
       "repo": "McpConnector",
       "family": "ai",
       "name": "MCP",
