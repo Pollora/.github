@@ -270,7 +270,7 @@
       "repo": "comb",
       "family": "package",
       "name": "Comb",
-      "tagline": "Turn off what your WordPress site does not use.",
+      "tagline": "Tidy WordPress, and its admin.",
       "command": "composer require pollora/comb"
     },
     {
